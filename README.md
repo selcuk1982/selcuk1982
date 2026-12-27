@@ -1,8 +1,7 @@
-### Hi there 👋
+### Dr. Selçuk ERGÜL — Siber Güvenlik & YBS Uzmanı | Full Stack Developer
 
-<!--
-**selcuk1982/selcuk1982** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-Yazılım sektörününe yeni giriş yaptım. patika.dev, turkcell geleceği yazanlar, udemy , btk akademi, vb eğitim kanallarından çok çeşitli onlarca kursa kayıt oldum. Bu sektöre önce nesnel tabanlı kodlama(OOP) ile başlayıp, daha sonra yapay zeka ile devam ederek, ilerde çok iyi bir senior full stack developper olmak istiyorum. ilk lisans mezuniyetim matematik olmasına rağmen (sonrasında yönetim bilişim sistemlerinde yüksek lisans yaptım) tekrar üniversite sınavına girip pamukkale üniversitesinde bilgisayar programcılığı bölümünü kazandım ve şuan orada 1. sınıfta okuyorum. hedefim DGS ile Bilgisayar veya yazılım mühendisliği okumak.
--->
+- **Odak Alanları:** Siber Tehdit İstihbaratı (CTI), SOC & SIEM (Wazuh), Zafiyet Analizi, Wi-Fi Güvenlik Denetimi (WPA2/WPA3), ISO/IEC 27001 BGYS, KVKK Teknik Tedbirleri.
+- **Yazılım & Ağ:** Python, JavaScript (ES6+), React, Redux, Node.js, SQL, MongoDB, REST API, Linux (Ubuntu/Debian), Cisco CCNA.
+- **Akademik:** Siber Güvenlik YL (2026), YBS YL, İşletme Doktorası (PhD), Uygulamalı Matematik Lisansı (Bakü Devlet Üni.).
+- **Diller:** Türkçe (Anadil), Azerice (İleri), Rusça (Noter Onaylı Yeminli Tercüman), İngilizce (Mesleki/Teknik).
+- **İletişim:** [LinkedIn](https://www.linkedin.com/in/dr-selcuk-e-aa05376a) • `selcuk2229@gmail.com`
